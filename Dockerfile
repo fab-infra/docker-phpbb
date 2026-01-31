@@ -1,5 +1,5 @@
-# PHP 8.2 base image
-FROM ghcr.io/fab-infra/php-apache:8.2-opensuse15
+# PHP 8.4 base image
+FROM ghcr.io/fab-infra/php-apache:8.4-opensuse16
 
 # Arguments
 ARG PHPBB_VERSION="3.3.15"
